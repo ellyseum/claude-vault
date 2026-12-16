@@ -1,10 +1,9 @@
 # 🔐 claude-vault
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-blueviolet)](https://docs.anthropic.com/en/docs/claude-code)
-[![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20WSL-lightgrey)]()
+[![quality](https://github.com/ellyseum/claude-vault/actions/workflows/quality.yml/badge.svg)](https://github.com/ellyseum/claude-vault/actions/workflows/quality.yml)
+[![License: MIT](https://img.shields.io/github/license/ellyseum/claude-vault)](LICENSE)
 
-Secure secrets handling for Claude Code. Keeps API keys out of session logs.
+A Claude Code plugin that keeps API keys out of session logs: it teaches Claude to run credentialed commands through self-deleting scripts, and ships `/secrets` commands to scan and redact keys already leaked into existing logs.
 
 ## The Problem
 
@@ -215,6 +214,7 @@ claude-vault/
 ├── .claude-plugin/
 │   ├── plugin.json
 │   └── marketplace.json
+├── .github/workflows/quality.yml
 ├── hooks/
 │   └── hooks.json          # Injects CRITICAL rule on session start
 ├── skills/
@@ -222,9 +222,13 @@ claude-vault/
 │       └── SKILL.md        # Teaches the pattern
 ├── bin/
 │   └── vault-run           # Utility commands
+├── LICENSE
+├── SECURITY.md
 └── README.md
 ```
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
+
+By [Ellyseum](https://github.com/ellyseum). This repository does not accept outside contributions; issues are welcome.
